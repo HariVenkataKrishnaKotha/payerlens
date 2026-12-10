@@ -1,0 +1,24 @@
+# private planning + assistant files
+_private/
+CLAUDE.md
+.claude/
+# data + tools
+tools/synthea/
+export/
+# .NET
+bin/
+obj/
+TestResults/
+*.local.json
+# secrets + local config
+.env
+.databrickscfg
+.databricks/
+# Python
+.venv/
+dist/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
