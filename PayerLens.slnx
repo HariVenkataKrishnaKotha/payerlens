@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="src/PayerLens.Api/PayerLens.Api.csproj" />
+  <Project Path="src/PayerLens.Domain/PayerLens.Domain.csproj" />
+  <Project Path="src/PayerLens.Infrastructure/PayerLens.Infrastructure.csproj" />
+  <Project Path="src/PayerLens.Seeder/PayerLens.Seeder.csproj" />
+  <Project Path="tests/PayerLens.UnitTests/PayerLens.UnitTests.csproj" />
+</Solution>

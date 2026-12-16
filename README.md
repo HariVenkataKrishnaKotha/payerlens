@@ -308,7 +308,7 @@ payerlens/
 ├─ global.json                   # SDK 10.0.4xx + MTP test runner
 ├─ Directory.Build.props         # Nullable, TreatWarningsAsErrors, LangVersion 14
 ├─ Directory.Packages.props      # central package management (pinned versions)
-└─ PayerLens.sln
+└─ PayerLens.slnx
 ```
 
 ## 9. How this was built

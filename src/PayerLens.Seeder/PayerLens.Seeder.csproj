@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PayerLens.Domain\PayerLens.Domain.csproj" />
+    <ProjectReference Include="..\PayerLens.Infrastructure\PayerLens.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
