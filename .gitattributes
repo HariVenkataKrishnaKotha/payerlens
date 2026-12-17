@@ -1,0 +1,14 @@
+# Store text files with LF in the repository; check out with the platform's line ending.
+* text=auto
+
+# Scripts that need one line ending wherever they are checked out
+*.sh   text eol=lf
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+
+# Binary files: never convert
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary
