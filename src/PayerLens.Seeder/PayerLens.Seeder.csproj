@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
+    <UserSecretsId>90ed96bc-2992-4cad-a81e-b49f05d00e55</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

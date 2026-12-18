@@ -2,6 +2,7 @@
 
   <PropertyGroup>
 	  <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <UserSecretsId>8df08848-a10e-48b7-8abb-f91654ef28e6</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
